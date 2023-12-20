@@ -22,6 +22,15 @@ _**Schets Spike 1**_
 
 <img width="700" alt="Schermafbeelding 2023-12-20 om 10 47 46" src="https://github.com/rosahoffer/back-to-static-creative-coding/assets/112861375/4ef7b02f-7131-4547-9ccd-b31acf1ae18d">
 
+### Design Critique
+
+Op woensdag 6 december had ik het genoegen mijn creatieve coding ontwerpen te presenteren aan Justus en medeklasgenoten. Mijn presentatie richtte zich voornamelijk op de esthetische aspecten van mijn project, waarbij ik mijn keuzes voor font- en kleurgebruik toelichtte.
+
+Ik begon mijn presentatie met het idee van letters die vloeiende en organische vormen aannemen. Mijn visie omvatte neonkleuren zoals elektrisch blauw en paars, die ik wilde combineren met zachte pasteltinten om een gebalanceerd contrast te creëren. Door middel van deze kleurselectie streefde ik naar een visueel aantrekkelijk en dynamisch ontwerp.
+
+Hoewel ik op dat moment nog niet veel specifieks kon delen over de achtergrond, gaf ik aan dat ik overwoog om een donkere achtergrond te gebruiken. Justus bracht hier interessante feedback naar voren, suggererend dat het boeiend zou zijn als de achtergrond een soort van galaxy space beweging zou hebben. Deze suggestie sloeg met mij aan als een creatieve en passende aanvulling op mijn oorspronkelijke concept.
+Deze presentatie en de waardevolle feedback van Justus en mijn klasgenoten hebben mijn ontwerpproces verder verrijkt en aangescherpt.
+
 ## Bouwen
 
 Tijdens de bouwfase zal ik de eerder beschreven elementen omzetten in concrete code. In het HTML-gedeelte implementeer ik de `startAnimation` en `stopAnimation` functies, die worden geactiveerd door op een kop (header) te klikken. Wanneer de animatie start, verschijnt een overlay en een tekstanimatie waarbij letters op een speelse manier bewegen en van kleur veranderen. Een "Stop Animation" knop wordt weergegeven om de animatie te stoppen. Bovendien wordt een kop ("All Tournaments") weergegeven, waarop kan worden geklikt om de animatie te starten als deze nog niet is gestart.
