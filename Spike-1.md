@@ -45,3 +45,33 @@ Tijdens de bouwfase zal ik de eerder beschreven elementen omzetten in concrete c
     <p class="subtitle-medium">View all tournaments</p>
 </header>
 ```
+
+### CSS:
+
+```css
+@keyframes pop {
+    50% {
+        transform: translateY(-1.5rem) scale(1.2);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+}    
+
+@keyframes jump {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    25% {
+        transform: translateY(-0.5rem);
+    }
+    50% {
+        transform: translateY(0);
+    }
+    75% {
+        transform: translateY(-0.5rem);
+    }
+}
+```
