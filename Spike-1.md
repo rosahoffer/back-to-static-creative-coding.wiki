@@ -22,3 +22,26 @@ _**Schets Spike 1**_
 
 <img width="700" alt="Schermafbeelding 2023-12-20 om 10 47 46" src="https://github.com/rosahoffer/back-to-static-creative-coding/assets/112861375/4ef7b02f-7131-4547-9ccd-b31acf1ae18d">
 
+## Bouwen
+
+Tijdens de bouwfase zal ik de eerder beschreven elementen omzetten in concrete code. In het HTML-gedeelte implementeer ik de `startAnimation` en `stopAnimation` functies, die worden geactiveerd door op een kop (header) te klikken. Wanneer de animatie start, verschijnt een overlay en een tekstanimatie waarbij letters op een speelse manier bewegen en van kleur veranderen. Een "Stop Animation" knop wordt weergegeven om de animatie te stoppen. Bovendien wordt een kop ("All Tournaments") weergegeven, waarop kan worden geklikt om de animatie te starten als deze nog niet is gestart.
+
+### HTML:
+
+```html
+<header>
+    {#if animationStarted}
+        <div class="background-overlay"></div>
+        <div class="creative-coding-spike-one">
+            <div class='text-animation shake jump' style='color: #7c4dff'>A</div>
+            <!-- Voeg hier de rest van de tekstanimatie toe -->
+            <div class='text-animation shake jump' style='color: #ff9100'>s</div>
+        </div>
+        <button on:click={stopAnimation}>Stop Animation</button>
+    {/if}
+    {#if showH2}
+        <h2 on:click={startAnimation} style="cursor: pointer;">All Tournaments</h2>
+    {/if}
+    <p class="subtitle-medium">View all tournaments</p>
+</header>
+```
