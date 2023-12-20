@@ -1,6 +1,6 @@
 ## Analyseren
 
-Tijdens mijn analysefase, specifiek voor spike 1, ben ik begonnen met het kiezen en bedenken van een experiment om specifieke vragen te beantwoorden en informatie te verzamelen. Om dit proces te faciliteren, heb ik gebruikgemaakt van de FDND Conceptroulette (https://conceptroulette.fdnd.nl/). Het thema dat uit dit experiment naar voren kwam:
+Tijdens mijn analysefase ben ik begonnen met het kiezen en bedenken van een experiment om specifieke vragen te beantwoorden en informatie te verzamelen. Om dit proces te faciliteren, heb ik gebruikgemaakt van de FDND Conceptroulette (https://conceptroulette.fdnd.nl/). Het thema dat uit dit experiment naar voren kwam:
 
 * **"Grumpy Abstract Gradient Page Load"**.
 
