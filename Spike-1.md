@@ -1,6 +1,8 @@
 ## Anaylyseren
 
-Tijdens mijn analysefase, specifiek voor spike 1, ben ik begonnen met het kiezen en bedenken van een experiment om specifieke vragen te beantwoorden en informatie te verzamelen. Om dit proces te faciliteren, heb ik gebruikgemaakt van de FDND Conceptroulette (https://conceptroulette.fdnd.nl/). Het thema dat uit dit experiment naar voren kwam, is **"Silly 90s space text animation"**.
+Tijdens mijn analysefase, specifiek voor spike 1, ben ik begonnen met het kiezen en bedenken van een experiment om specifieke vragen te beantwoorden en informatie te verzamelen. Om dit proces te faciliteren, heb ik gebruikgemaakt van de FDND Conceptroulette (https://conceptroulette.fdnd.nl/). Het thema dat uit dit experiment naar voren kwam, is 
+
+* **"Silly 90s space text animation"**.
 
 Mijn focus ligt nu op het toepassen van dit thema op een van de titels op de homepage. Om dit te bereiken, ben ik gestart met het verkennen van inspiratie op het web. Een representatieve afbeelding van mijn inspiratie is te vinden hieronder:
 
