@@ -10,9 +10,6 @@ _**Inspiratie Thema**_
 
 <img width="700" alt="Schermafbeelding 2023-12-20 om 12 40 40" src="https://github.com/rosahoffer/back-to-static-creative-coding/assets/112861375/44d98155-7910-4528-ab5c-96d494c3ca12">
 
-<img width="700" alt="Schermafbeelding 2023-12-20 om 10 47 46" src="https://github.com/rosahoffer/back-to-static-creative-coding/assets/112861375/4a5c5c39-af13-4c37-baed-6e74a7a17fb9">
-
-
 ## Ontwerpen
 
 _**Schets Spike 2**_
