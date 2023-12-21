@@ -29,3 +29,73 @@ _**Schets spike 3**_
 Om te voldoen aan het thema "Outlandish Acid Graphic Breath", heb ik gekozen voor een palet van opvallende en levendige kleuren. Deze kleuren zullen niet alleen het woord "GOAL" markeren, maar ook de transformatie achter het woord versterken. Het gebruik van heldere en gedurfde kleuren voor een zwarte achtergrond zal de animatie passen bij het thema.
 
 ## Bouwen
+
+>Bouwfase - Animatie Implementatie
+
+In deze fase zal ik de implementatie van de animatie bespreken aan de hand van de verstrekte HTML- en CSS-code. Het doel is om het woord "GOALLL" dynamisch binnen te laten vliegen en te laten transformeren, zoals beschreven in de ontwerpfase.
+
+**Toelichting**
+
+- In de CSS-code wordt de animatie van het woord "GOALLL" gedefinieerd met behulp van keyframes (`@keyframes liquid`). Hier wordt de `scaleY`-transformatie gebruikt om het woord te laten uitrekken en inkrimpen op verschillende punten van de animatie.
+
+- De `::before` en `::after` pseudo-elementen worden gebruikt om extra visuele effecten toe te voegen aan het woord "GOALLL".
+
+- Het achtergrondelement `lines-background` maakt gebruik van `mix-blend-mode` en `repeating-linear-gradient` om een lijnachtig grafisch effect te creëren.
+
+
+### CSS
+
+```css
+.glitch {
+  color: black;
+  position: relative;
+  font-size: 10rem;
+  text-shadow: 0 0 10px var(--hover-background-color);
+  animation: liquid 2s infinite alternate-reverse;
+}
+
+.glitch::before {
+  content: attr(data-text);
+  position: absolute;
+  left: -0.3rem;
+  color: magenta;
+  text-shadow: -5px 0 var(--hover-background-color);
+  animation: liquid 2s infinite alternate-reverse;
+  filter: blur(1px);
+}
+
+.glitch::after {
+  content: attr(data-text);
+  position: absolute;
+  left: 0.3rem;
+  text-shadow: -5px 0 var(--button-background-color);
+}
+
+@keyframes liquid {
+  0%, 50% {
+    transform: scaleY(3);
+  }
+  10% {
+    transform: scaleY(5);
+  }
+  30% {
+    transform: scaleY(1);
+  }
+}
+
+.lines-background {
+  overflow: hidden;
+  mix-blend-mode: difference;
+}
+
+.lines-background::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: repeating-linear-gradient(to bottom, transparent 0%, rgba(255, 255, 255, 0.05), transparent 1%);
+}
+
+```
