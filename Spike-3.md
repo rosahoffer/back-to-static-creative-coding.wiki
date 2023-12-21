@@ -42,6 +42,8 @@ In deze fase zal ik de implementatie van de animatie bespreken aan de hand van d
 
 - Het achtergrondelement `lines-background` maakt gebruik van `mix-blend-mode` en `repeating-linear-gradient` om een lijnachtig grafisch effect te creëren.
 
+_Benieuwd naar de animatie? Check [hier](https://rosahoffer.github.io/back-to-static-creative-coding/spike-3.html) de animatie!_
+
 
 ### CSS
 
